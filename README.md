@@ -158,4 +158,4 @@ streamlit run app.py
 
 ### Ссылка на приложение
 
-[Streamlit](ссылка после публикации)
+[Streamlit](https://ml-hw1-car-price-prediction-otbtxlhlfbrjjfcqt69jg5.streamlit.app/)
